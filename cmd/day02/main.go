@@ -13,8 +13,8 @@ func main() {
 	part1 := solvePart1(program)
 	part2 := solvePart2(program)
 
-	fmt.Println("Part 1: ", part1)
-	fmt.Println("Part 2: ", part2)
+	fmt.Println("Part 1:", part1)
+	fmt.Println("Part 2:", part2)
 }
 
 func solvePart1(program string) int {
